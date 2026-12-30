@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+<title>9:00 demo request. 9:08 rep replies. 9:14 automated invitation sent.</title>
+<rect x="0" y="0" width="1200" height="210" rx="0" fill="#fff1cf"/>
+<rect x="0" y="0" width="1200" height="8" rx="0" fill="#ff603c"/>
+<path d="M0 99H1200" stroke="#101936" stroke-width="9" fill="none"/>
+<g text-anchor="middle">
+<text x="190" y="61" font-family="Arial,sans-serif" font-weight="700" letter-spacing="3" font-size="49" fill="#101936">9:00</text>
+<circle cx="190" cy="99" r="23" fill="#101936"/>
+<circle cx="190" cy="99" r="13" fill="#fff1cf"/>
+<text x="190" y="179" font-family="Arial,sans-serif" font-weight="bold" fill="#101936" font-size="50">Request</text>
+</g>
+<g text-anchor="middle">
+<text x="593" y="61" font-family="Arial,sans-serif" font-weight="700" letter-spacing="3" font-size="49" fill="#101936">9:08</text>
+<circle cx="593" cy="99" r="23" fill="#101936"/>
+<circle cx="593" cy="99" r="13" fill="#fff1cf"/>
+<text x="593" y="179" font-family="Arial,sans-serif" font-weight="bold" fill="#101936" font-size="50">Reply</text>
+</g>
+<g text-anchor="middle">
+<text x="1004" y="61" font-family="Arial,sans-serif" font-weight="700" letter-spacing="3" font-size="49" fill="#101936">9:14</text>
+<circle cx="1004" cy="99" r="23" fill="#101936"/>
+<circle cx="1004" cy="99" r="13" fill="#fff1cf"/>
+<text x="1004" y="179" font-family="Arial,sans-serif" font-weight="bold" fill="#101936" font-size="50">Invite</text>
+</g>
+<path fill="#101936" d="M388 80l26 19 -26 19Z"/>
+<path fill="#101936" d="M795 80l26 19 -26 19Z"/>
+
+<circle cx="1004" cy="99" r="13" fill="#ff603c"/>
+</svg>

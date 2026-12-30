@@ -1,4 +1,9 @@
-[![Stephen Stilwell · GTM Engineer. A train crosses the East River at sunset.](assets/brooklyn.svg)](https://gtm-city.vercel.app/)
+<a href="https://gtm-city.vercel.app/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/brooklyn-still.svg">
+  <img src="assets/brooklyn.svg" alt="Stephen Stilwell · GTM Engineer. A train crosses the East River at sunset." width="1200">
+</picture>
+</a>
 
 # I build the tools I wanted when I ran sales.
 
@@ -12,7 +17,10 @@ When I became Director of Business Development, I kept coding. I wrote the integ
 
 Here’s a fictional case from my book. Ana asks for a demo. A rep gets back to her in eight minutes. Six minutes later, she gets a cold email asking if she’d like a demo.
 
-![9:00 demo request. 9:08 rep replies. 9:14 automated invitation sent.](assets/six-minutes.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/six-minutes-still.svg">
+  <img src="assets/six-minutes.svg" alt="9:00 demo request. 9:08 rep replies. 9:14 automated invitation sent." width="1200">
+</picture>
 
 **Where would you look first?** Open any of the three to compare notes.
 
