@@ -1,42 +1,61 @@
-# Hey, I'm Stephen 👋
+# Hey, I’m Stephen Stilwell 👋
 
-I'm a **GTM engineer**. I used to work on autonomous systems at MARTAC. Then I led business development at HEKA Aero. These days I build the open-source sales tools I wish I'd had.
+I’m a **GTM engineer**. I worked on systems integration at Wabtec and autonomous systems at MARTAC. Then I led business development at HEKA Aero.
 
-I like to start with a question a sales rep can answer in five seconds and an engineer can spend a month trying to automate.
+I’ve been on both sides of “Can we automate this?” I can sit with a rep to figure out why they keep a second spreadsheet, then write the code that lets them retire it.
 
-[**Try my tools**](https://gtm-workbench-beta.vercel.app/) · [Read Useful in Practice](https://stephenstilwell.com/) · [Say hi on LinkedIn](https://www.linkedin.com/in/stilwellstephen/)
+**I’m open to GTM engineering roles.** [Let’s talk on LinkedIn](https://www.linkedin.com/in/stilwellstephen/) · [Try my tools](https://gtm-workbench-beta.vercel.app/) · [Read my field notes](https://stephenstilwell.com/)
 
-[![One slot left. Who gets the call? In two consecutive 14-day periods, Atlas grew from 11 to 12 active users and Cove grew from 1 to 6. Simulated data.](https://raw.githubusercontent.com/stephenstilwell/stephenstilwell/main/assets/sales-replay.svg)](https://gtm-product-signals.vercel.app/)
+## The business behind the code
 
-Atlas has twice as many people using your product. Cove just went from one person to a team of six. **Who would you pick?**
+I publish [Useful in Practice](https://stephenstilwell.com/) and wrote [*GTM Engineering for Beginners*](https://www.amazon.com/dp/B0HXZXLHGG). By December 2026, I’d grown my audience to **about 15,000 LinkedIn followers** and **1,500 newsletter subscribers**.
+
+I run the site on Cloudflare Workers and D1, with Stripe for checkout and Resend for email. When someone buys a toolkit and the download link doesn’t arrive, I’m the person they email.
 
 <details>
-<summary><strong>See my pick and what happened over the next 60 days</strong></summary>
+<summary><strong>What I test before shipping a checkout change</strong></summary>
 
-I'd call **Cove**. I'd want to know what that first person showed the other five.
+What happens if Stripe sends the same payment event twice? Can a buyer recover a download on another device? What happens to access after a refund?
 
-In this simulation, a new opportunity for Cove appeared four days later and qualified on day 11. Atlas never qualified during the 60-day window.
+I test those cases locally with simulated payments and email. That same problem shows up in sales. If a webhook arrives twice, a rep can end up with two tasks to call the same person.
 
-Here's the catch. Cove might have bought without a call. If I were rolling this out to a sales team, I'd hold back a random sample of eligible accounts and measure whether calling actually changed the outcome.
-
-That's why I built [Product Signals](https://github.com/stephenstilwell/gtm-product-signals). You can [replay the decision](https://gtm-product-signals.vercel.app/) with a different number of sales slots or dig into the Python and DuckDB code.
+I built [Workflow Preflight](https://github.com/stephenstilwell/gtm-workflow-preflight) so other teams can test decisions like that before connecting a workflow to their CRM. [Try the broken example](https://github.com/stephenstilwell/gtm-workflow-preflight/blob/main/docs/tutorial.md).
 
 </details>
 
-## A few things you can steal for your team
+## Try a decision from Product Signals
 
-**[Workflow Preflight](https://github.com/stephenstilwell/gtm-workflow-preflight)** · What happens if the same webhook arrives twice? Run the [broken workflow example](https://github.com/stephenstilwell/gtm-workflow-preflight/blob/main/docs/tutorial.md) and see how to catch duplicate tasks before a rep gets two reminders to call the same person.
+[![One slot left. Who gets the call? In two consecutive 14-day periods, Atlas grew from 11 to 12 active users and Cove grew from 1 to 6. Simulated data.](https://raw.githubusercontent.com/stephenstilwell/stephenstilwell/main/assets/sales-replay.svg)](https://gtm-product-signals.vercel.app/)
 
-**[Revenue Intelligence](https://gtm-revenue-intelligence.vercel.app/)** · A sales team has $2.6M in open deals and a $2.5M target. Why are they still forecast to miss? Explore the fictional pipeline, or [run the analysis locally](https://github.com/stephenstilwell/gtm-revenue-intelligence/blob/main/docs/integrations.md) with your own HubSpot data.
+You’ve got time to research one more account. Atlas has twice as many active users. Cove just went from one person to a team of six.
 
-**[GTM Agent Skills](https://gtm-agent-skills-nu.vercel.app/)** · I packaged 13 workflows for Claude Code and Codex. If you're paying for enrichment, start with [the Clay waterfall benchmark](https://github.com/stephenstilwell/gtm-agent-skills/blob/main/.agents/skills/benchmark-clay-waterfalls/SKILL.md) to compare credits spent per verified record.
+<details>
+<summary><strong>Make your pick, then see mine</strong></summary>
 
-## Want to build something together?
+I’d call **Cove**. I’d want to know what got the other five people interested.
 
-I'm open to **GTM engineering roles**. I can sit down with your reps, work out where deals get stuck, and build the fix. If there's a spreadsheet your entire sales team quietly depends on, I'd love to hear what happens when it breaks.
+In this simulation, a new opportunity for Cove appeared four days later and qualified on day 11. Atlas never qualified during the 60-day window.
 
-[**Tell me about it on LinkedIn ↗**](https://www.linkedin.com/in/stilwellstephen/)
+Would the call have made a difference? Maybe Cove was going to buy anyway. I’d randomly hold back a group of eligible accounts from outreach and compare qualification rates before asking the whole sales team to change how they work.
+
+</details>
+
+[Play the 60-day replay](https://gtm-product-signals.vercel.app/) · [Explore the Python and DuckDB code](https://github.com/stephenstilwell/gtm-product-signals)
+
+## What’s eating up your team’s week?
+
+| If this sounds familiar… | Start here |
+| --- | --- |
+| “We have $2.6M in pipeline. How are we missing a $2.5M target?” | [Move a deal out of the quarter](https://gtm-revenue-intelligence.vercel.app/) in a simulated forecast, or [use your own HubSpot data locally](https://github.com/stephenstilwell/gtm-revenue-intelligence/blob/main/docs/integrations.md). |
+| “We’re paying for enrichment twice.” | [Compare provider overlap and cost](https://waterfall-lab-uip.vercel.app/) with your own CSV in Waterfall Lab. |
+| “Every rep has a different prompt for account research.” | [Give the team a shared workflow](https://gtm-agent-skills-nu.vercel.app/) with 13 open-source skills for Claude Code and Codex. |
+
+## Hiring a GTM engineer?
+
+Give me ten leads from last week and an hour with the rep who got them. I’d trace where each lead came from and what the rep had to look up by hand. If half the leads went to the wrong owner, I’d fix routing before spending another dollar on enrichment.
+
+[**Message me on LinkedIn**](https://www.linkedin.com/in/stilwellstephen/) and tell me what’s in that second spreadsheet.
 
 ---
 
-I publish [Useful in Practice](https://stephenstilwell.com/) and wrote [*GTM Engineering for Beginners*](https://www.amazon.com/dp/B0HXZXLHGG). If you'd rather play than read, I made [GTM City](https://gtm-city.vercel.app/). You've got $25,000 and 30 days to build $1M in simulated pipeline in New York. Good luck.
+P.S. I made a game called [GTM City](https://gtm-city.vercel.app/). You get $25,000 and 30 days to build $1M in simulated pipeline in New York. If you beat it, I want to hear how you spent the first $1,000.
