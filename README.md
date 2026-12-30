@@ -1,39 +1,42 @@
-# Stephen Stilwell | GTM Engineer
+# Hey, I'm Stephen 👋
 
-I build open-source software that helps revenue teams decide which accounts to pursue and catch costly mistakes before automations reach customers.
+I'm a **GTM engineer**. I used to work on autonomous systems at MARTAC. Then I led business development at HEKA Aero. These days I build the open-source sales tools I wish I'd had.
 
-I started in systems integration at Wabtec and worked on autonomous systems at MARTAC. Later, I led business development at HEKA Aero. That experience shaped how I build sales tools. If a workflow tells a rep to call an account, the rep should be able to see why. The engineer should be able to reproduce the decision.
+I like to start with a question a sales rep can answer in five seconds and an engineer can spend a month trying to automate.
 
-[**Explore GTM Workbench**](https://gtm-workbench-beta.vercel.app/) · [**Read Useful in Practice**](https://stephenstilwell.com/) · [**Connect on LinkedIn**](https://www.linkedin.com/in/stilwellstephen/)
+[**Try my tools**](https://gtm-workbench-beta.vercel.app/) · [Read Useful in Practice](https://stephenstilwell.com/) · [Say hi on LinkedIn](https://www.linkedin.com/in/stilwellstephen/)
 
-## Start with a revenue decision
+[![One slot left. Who gets the call? In two consecutive 14-day periods, Atlas grew from 11 to 12 active users and Cove grew from 1 to 6. Simulated data.](https://raw.githubusercontent.com/stephenstilwell/stephenstilwell/main/assets/sales-replay.svg)](https://gtm-product-signals.vercel.app/)
 
-**How can a team have $2.6 million in open pipeline and still expect to miss a $2.5 million target?**
+Atlas has twice as many people using your product. Cove just went from one person to a team of six. **Who would you pick?**
 
-I built [**GTM Revenue Intelligence**](https://gtm-revenue-intelligence.vercel.app/) to make that question easy to investigate. In the fictional Aegis Cloud workspace, the forecast comes up $22,925 short. Open **Forecast**, delay a deal, then use **Pipeline** to see which opportunities deserve attention this week.
+<details>
+<summary><strong>See my pick and what happened over the next 60 days</strong></summary>
 
-The public demo uses synthetic data. The [Python connectors](https://github.com/stephenstilwell/gtm-revenue-intelligence/blob/main/docs/integrations.md) let you run a private review locally with a CSV or read-only HubSpot access.
+I'd call **Cove**. I'd want to know what that first person showed the other five.
 
-[Try the demo](https://gtm-revenue-intelligence.vercel.app/) · [Read the methodology](https://github.com/stephenstilwell/gtm-revenue-intelligence/blob/main/docs/methodology.md) · [Inspect the code](https://github.com/stephenstilwell/gtm-revenue-intelligence)
+In this simulation, a new opportunity for Cove appeared four days later and qualified on day 11. Atlas never qualified during the 60-day window.
 
-## Tools for GTM engineers
+Here's the catch. Cove might have bought without a call. If I were rolling this out to a sales team, I'd hold back a random sample of eligible accounts and measure whether calling actually changed the outcome.
 
-| Project | What you can do with it |
-| --- | --- |
-| [**Workflow Preflight**](https://github.com/stephenstilwell/gtm-workflow-preflight) | Test exported CRM decisions in CI. Catch duplicate tasks after a webhook replay or flag a customer about to enter a prospecting sequence. [Walk through a failure](https://github.com/stephenstilwell/gtm-workflow-preflight/blob/main/docs/tutorial.md) |
-| [**Product Signals**](https://github.com/stephenstilwell/gtm-product-signals) | Give a rep two review slots and compare which accounts two scoring policies select. Replay the next 60 days using Python and DuckDB. [Try the replay](https://gtm-product-signals.vercel.app/) |
-| [**GTM Agent Skills**](https://github.com/stephenstilwell/gtm-agent-skills) | Install 13 skills for Codex or Claude Code, including HubSpot record matching, Clay enrichment cost analysis and outbound checks. [Browse the skills](https://gtm-agent-skills-nu.vercel.app/) |
-| [**RevOps Lab**](https://github.com/stephenstilwell/gtm-revops-lab) | Trace a deal from booked ARR through commissions, billing and renewal in a Python and SQLite lab. Practice implementation in a Salesforce training org. |
+That's why I built [Product Signals](https://github.com/stephenstilwell/gtm-product-signals). You can [replay the decision](https://gtm-product-signals.vercel.app/) with a different number of sales slots or dig into the Python and DuckDB code.
 
-## Learn GTM engineering
+</details>
 
-I publish [Useful in Practice](https://stephenstilwell.com/) and wrote [*GTM Engineering for Beginners*](https://www.amazon.com/dp/B0HXZXLHGG). I also built two ways to practice the work.
+## A few things you can steal for your team
 
-- [**Commercial Engineering**](https://gtm-commercial-engineering.vercel.app/) is an open handbook with worked examples and hands-on labs. [Contribute to the handbook](https://github.com/stephenstilwell/gtm-commercial-engineering).
-- [**GTM City**](https://gtm-city.vercel.app/) gives you a simulated $25,000 budget and 30 days to build $1 million in qualified pipeline in New York City. [Explore the model](https://github.com/stephenstilwell/gtm-city).
+**[Workflow Preflight](https://github.com/stephenstilwell/gtm-workflow-preflight)** · What happens if the same webhook arrives twice? Run the [broken workflow example](https://github.com/stephenstilwell/gtm-workflow-preflight/blob/main/docs/tutorial.md) and see how to catch duplicate tasks before a rep gets two reminders to call the same person.
 
-## Work with me
+**[Revenue Intelligence](https://gtm-revenue-intelligence.vercel.app/)** · A sales team has $2.6M in open deals and a $2.5M target. Why are they still forecast to miss? Explore the fictional pipeline, or [run the analysis locally](https://github.com/stephenstilwell/gtm-revenue-intelligence/blob/main/docs/integrations.md) with your own HubSpot data.
 
-I'm open to **GTM engineering and revenue systems roles**. If you're hiring someone who can work with sales leaders and own the technical implementation, [message me on LinkedIn](https://www.linkedin.com/in/stilwellstephen/).
+**[GTM Agent Skills](https://gtm-agent-skills-nu.vercel.app/)** · I packaged 13 workflows for Claude Code and Codex. If you're paying for enrichment, start with [the Clay waterfall benchmark](https://github.com/stephenstilwell/gtm-agent-skills/blob/main/.agents/skills/benchmark-clay-waterfalls/SKILL.md) to compare credits spent per verified record.
 
-If you've seen a GTM workflow fail in an interesting way, [share a synthetic example in Workflow Preflight](https://github.com/stephenstilwell/gtm-workflow-preflight/issues). Include what happened and what should have happened so we can turn it into a regression test.
+## Want to build something together?
+
+I'm open to **GTM engineering roles**. I can sit down with your reps, work out where deals get stuck, and build the fix. If there's a spreadsheet your entire sales team quietly depends on, I'd love to hear what happens when it breaks.
+
+[**Tell me about it on LinkedIn ↗**](https://www.linkedin.com/in/stilwellstephen/)
+
+---
+
+I publish [Useful in Practice](https://stephenstilwell.com/) and wrote [*GTM Engineering for Beginners*](https://www.amazon.com/dp/B0HXZXLHGG). If you'd rather play than read, I made [GTM City](https://gtm-city.vercel.app/). You've got $25,000 and 30 days to build $1M in simulated pipeline in New York. Good luck.
